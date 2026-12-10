@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TwitterAPI.io provides a third‑party REST API that mirrors X (formerly Twitter) data, offering endpoints for tweets, users, and analytics. The service includes comprehensive documentation at https://docs.twitterapi.io, an MCP portal at https://mcp.twitterapi.io/mcp, and public pricing information. It aims to give developers reliable access to X data without direct platform restrictions.
+TwitterAPI.io provides a third‑party REST API that mirrors X (formerly Twitter) data, offering endpoints for tweets, users, and analytics. The service includes comprehensive documentation at https://docs.twitterapi.io, an MCP portal at https://mcp.twitterapi.io/mcp, and public pricing information. It aims to give developers reliable access to X data without direct platform restrictions, supporting both traditional applications and AI agents with predictable per‑call pricing, no minimum spend, and detailed usage metrics.
 
-**Areas:** Company · X-API · Data-Provider · REST · Third-Party
+**Areas:** Company · xAPI · Data Provider · REST · Third Party
 
 ## TwitterAPI.io on APIs.io
 
@@ -82,11 +82,17 @@ Everything profiled for TwitterAPI.io is published on APIs.io rather than in thi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [twitterapi-io-mcp.yml](https://apis.io/servers/twitterapi-io/twitterapi-io-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Twitterapi Io Agentic Access](https://apis.io/agentic-access/twitterapi-io/twitterapi-io-agentic-access/)
+- [TwitterAPI.io Agentic Access](https://apis.io/agentic-access/twitterapi-io/twitterapi-io-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -115,20 +121,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Twitterapi Io Authentication](https://apis.io/security/twitterapi-io/twitterapi-io-authentication/)
-- [Twitterapi Io Domain Security](https://apis.io/security/twitterapi-io/twitterapi-io-domain-security/)
+- [TwitterAPI.io Authentication](https://apis.io/security/twitterapi-io/twitterapi-io-authentication/)
+- [TwitterAPI.io Domain Security](https://apis.io/security/twitterapi-io/twitterapi-io-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Twitterapi Io Plans Pricing](https://apis.io/plans/twitterapi-io/twitterapi-io-plans-pricing/)
+- [TwitterAPI.io Plans Pricing](https://apis.io/plans/twitterapi-io/twitterapi-io-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Twitterapi Io Rate Limits](https://apis.io/rate-limits/twitterapi-io/twitterapi-io-rate-limits/)
+- [TwitterAPI.io Rate Limits](https://apis.io/rate-limits/twitterapi-io/twitterapi-io-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [TwitterAPI.io Finops](https://apis.io/finops/twitterapi-io/twitterapi-io-finops/)
 
 ## Where to find this API
 
@@ -145,44 +157,49 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.0** — strong · rubric 0.25.0 · scored 2026-10-29
+**Kin Score 51.2** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 58.9 |
-| Contract governance | 79.1 |
-| Operational transparency | 28.4 |
+| Discoverability | 75.0 |
+| Contract quality | 67.5 |
+| Contract governance | 22.0 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 50.5 |
+| Access clarity | 53.2 |
 
-**Agent readiness 58.4** — agent-ready (gated down from agent-native)
+**Agent readiness 44.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | yes |
+| Well Known Catalog | — |
 | Consent Identity | — |
-| Agent Card | conformant |
+| Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | verified |
+| Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/twitterapi-io/](https://apis.io/providers/twitterapi-io/).
 
